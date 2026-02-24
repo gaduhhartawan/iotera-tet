@@ -115,8 +115,8 @@ const Dashboard = () => {
                 </TableHeader>
 
                 <TableBody>
-                  {paginatedData.map((trx) => (
-                    <TableRow key={trx.detail.order_id}>
+                  {paginatedData.map((trx, idx) => (
+                    <TableRow key={`${trx.detail.order_id}-${idx}`}>
                       <TableCell className="font-medium">
                         {trx.detail.order_id}
                       </TableCell>
